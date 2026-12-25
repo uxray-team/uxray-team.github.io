@@ -15,12 +15,4 @@ hero:
     - theme: alt
       text: Discord
       link: https://discord.gg/9V3rCeMw7y
-
-features:
-  - title: Code Quality
-    details: Обновлённая и оптимизированная кодовая база расчитаная на современные IDE и системы сборки
-  - title: SDK
-    details: Полный набор инструментов, включая компиляторы, редакторы, различные утилиты и плагины
-  - title: Platforms
-    details: Поддержка Clear Sky, Shadow of Chernobyl, а также исправления сетевой игры
 ---
