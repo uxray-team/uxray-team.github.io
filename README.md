@@ -1,4 +1,12 @@
-# Ultimate X-Ray
+# Ultimate X-Ray Site
+
+## Installation
+
+1. Install Node.js
+2. Navigate to folder with this repository
+3. In Node.js command prompt, execute command `npm install`
+4. To run site locally, execute command `npm run docs:dev`
+
 
 ## License
 
